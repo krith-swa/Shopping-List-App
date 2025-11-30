@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Shopping List</title>
+
+        <link rel="stylesheet" href="index.css">
+
+        <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+        <link rel="manifest" href="site.webmanifest">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <h1 id="app-title">Shopping List</h1>
+
+            <span id="list-btns">
+                <button type="button" id="new-list-button">New List</button>
+                <button type="button" id="choose-list-button">Choose List</button>
+            </span>
+
+            <span id="new-list-form">
+                <input type="text" id="list-field" placeholder="List Name">
+                <button type="button" id="create-button">Create</button>
+            </span>
+            <span id="list-msg" class="msg"></span>
+
+            <ul id="choose-list-options">
+            </ul>
+
+            <h2 id="list-head">default</h2>
+
+            <img src="shoppingcart.jpg" alt="image" id="cart-img">
+            <input type="text" id="item-field" placeholder="Item">
+            <input type="text" id="quant-field" placeholder="Quantity">
+
+            <span id="item-btns">
+                <button type="button" id="rst-button">Clear Item</button>
+                <button type="button" id="add-button">Add Item</button>
+            </span>
+            <span id="alert-msg" class="msg"></span>
+
+            <ul id="shopping-list">
+            </ul>
+
+            <button type="button" id="clr-button">Clear List</button>
+        </div>
+        
+        <script src="index.js" type="module"></script>
+    </body>
+</html>
